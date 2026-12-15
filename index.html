@@ -26,6 +26,10 @@ header {
 .faq { border-bottom: 1px solid #9DBFCC; padding: 16px 0; }
 .faq summary { cursor: pointer; font-size: 20px; font-weight: 600; }
 .faq p { margin: 12px 0 0; }
+html { scroll-behavior: smooth; }
+.menu { position: sticky; top: 0; z-index: 10; display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 24px; padding: 8px 16px; background: #fff; border-bottom: 1px solid #9DBFCC; }
+.menu a { padding: 8px 0; font-weight: 600; text-decoration: none; }
+section, footer { scroll-margin-top: 64px; }
 </style>
 </head>
 <body>
@@ -51,6 +55,12 @@ header {
 </nav>
 </div>
 </header>
+<nav class="menu" aria-label="Secciones">
+  <a href="#trabajos">Trabajos</a>
+  <a href="#modelos">Equipos</a>
+  <a href="#preguntas">Preguntas</a>
+  <a href="#contacto">Contacto</a>
+</nav>
 <section class="w g">
 <div>
 <h2>Reparación y mantenimiento</h2>
@@ -71,7 +81,7 @@ header {
 <figcaption><strong id="m-title" style="font-size: 22px"></strong><p id="m-desc"></p><a class="b" href="#contacto">Consultar precio</a></figcaption>
 </figure>
 </section>
-<section style="background: #EAF4F7">
+<section id="trabajos" style="background: #EAF4F7">
 <div class="w">
 <h2>Trabajos realizados</h2>
 <figure style="margin: 0 auto; max-width: 760px">
@@ -90,7 +100,7 @@ header {
 </figure>
 </div>
 </section>
-<section class="w">
+<section id="preguntas" class="w">
   <h2>Preguntas frecuentes</h2>
   <details class="faq">
     <summary>¿Cada cuánto conviene hacer mantenimiento?</summary>
